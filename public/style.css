@@ -1,4 +1,4 @@
-body{
+/* body{
     font-family:Arial;
     text-align:center;
     background:#1f2937;
@@ -29,4 +29,104 @@ body{
     background-color: lightyellow;
     border: 0px solid rgb(92, 255, 4);
     border-color: rgb(0, 0, 0);
+} */
+
+
+
+
+
+
+
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #1f2937;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+#status {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* Responsive board */
+#board {
+    width: min(90vw, 360px);
+    aspect-ratio: 1 / 1;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+
+    margin: 0 auto 20px;
+}
+
+/* Responsive cells */
+.cell {
+    background: white;
+    color: black;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: clamp(2rem, 10vw, 4rem);
+    font-weight: bold;
+
+    cursor: pointer;
+    user-select: none;
+    aspect-ratio: 1 / 1;
+
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+/* Winning cells */
+.cell.win {
+    background-color: #fff8a6;
+    border: 3px solid #facc15;
+}
+
+/* Restart button */
+#restartBtn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 1rem;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    background: #2563eb;
+    color: white;
+}
+
+#restartBtn:hover {
+    background: #1d4ed8;
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    body {
+        padding: 15px;
+    }
+
+    #status {
+        font-size: 1rem;
+    }
+
+    #board {
+        width: 95vw;
+    }
 }
