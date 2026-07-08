@@ -1,0 +1,32 @@
+body{
+    font-family:Arial;
+    text-align:center;
+    background:#1f2937;
+    color:white;
+}
+
+#board{
+    width:306px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,100px);
+    gap:3px;
+}
+
+.cell{
+    width:100px;
+    height:100px;
+    background:white;
+    color:black;
+    font-size:50px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+}
+
+.win {
+    background-color: lightyellow;
+    border: 0px solid rgb(92, 255, 4);
+    border-color: rgb(0, 0, 0);
+}
